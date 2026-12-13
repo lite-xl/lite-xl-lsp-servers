@@ -12,7 +12,9 @@ lsp.add_server(common.merge({
   file_patterns = {
     "%.glsl$",
     "%.vsh$",
-    "%.fsh$"
+    "%.fsh$",
+    "%.vert$",
+    "%.frag$"
   },
   command = { installed_path .. (PLATFORM == "Windows" and ".exe" or "") },
   verbose = false
