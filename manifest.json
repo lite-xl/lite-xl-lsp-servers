@@ -465,6 +465,13 @@
     ],
     "dependencies": { "language_psql": {}, "lsp": {} }
   },{
+    "id": "lsp_teal",
+    "description": "LSP support for Teal via teal-language-server (requires `luarocks install teal-language-server`).",
+    "path": "plugins/lsp_teal.lua",
+    "version": "2026.12.13",
+    "mod_version": "3",
+    "dependencies": { "language_teal": {}, "lsp": {} }
+  },{
     "id": "lsp_tex",
     "description": "Automatic configuration/binary download for LSP completion for TeX with texlab.",
     "path": "plugins/lsp_tex.lua",
